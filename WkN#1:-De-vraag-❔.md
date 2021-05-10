@@ -2,12 +2,12 @@ In de post [Wat is een goede frontend developer](https://css-tricks.com/what-mak
 
 ## Wat maakt een Frontend Developer goed? 👩🏼‍💻
 
-### User experience Design 🎨
+### UX/UI Design 🎨
 
 Als een frontend developer is het belangrijk naast HTML, CSS en JS, goede kennis te hebben van de **user experience en interface** design. Je bouwt een website of applicatie die gebruikers gaan gebruiken en daarvoor is de user experience van groot belang. Je moet goede feedback ingebouwd hebben zoals een loading state, zodat de gebruiker ziet wat er gebeurt en niet meteen weer weggaat bij slechte user experience. Je moet dus begrijpen wat de **UI stack** inhoud en dit kunnen toepassen om goed te **communiceren** naar je gebruikers.
 
 ![](https://www.scotthurff.com/content/images/2019/06/ui-stack.jpg)
-source: [Scott Hurf Blog Post](https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/)
+**bron:** [Scott Hurf Blog Post](https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/)
 
 Wanneer er een error voorkomt binnen de code moet je een error state kunnen laten zien aan een gebruiker en weer kunnen terug navigeren naar de vorige pagina. Daarnaast begrip van de **[ui principles](http://bokardo.com/principles-of-user-interface-design/)** is ook een goede skill om te hebben als frontend developer. Als je dit goed toepast verbeter je hiermee het user design voor de gebruiker. 
 
@@ -16,6 +16,6 @@ Als frontend developer moet je de **gebruiker op de eerste plaats** zetten en je
 
 Samengevat wat ik denk dat frontend developers als skills moeten hebben is verstand van **user experience** design, de **ui principles** en **ui stack**, de **gebruiker** op de **eerste plaats**, denk na over **toegankelijkheid** en **testen**. Alleen code schrijven en ervan uit gaan dat de gebruiker het snapt omdat jij snapt wat je bouwt, daar kom je niet ver mee en dan loop je geheid tegen dingen op. Gebruik van goede feedback en een goede ervaring ontwerpen zorgt ervoor dat de gebruiker met een positief gevoel de applicatie kan gebruiken.
 
-
 ## Wat voor frontender ben ik? 🤓
-...
+
+Ik denk dat ik mezelf een **creative developer** kan noemen. Omdat ik niet alleen op gebied van code kennis heb maar ook op gebied van design. Nu is op dit moment niet mijn doel op echt een frontend developer te worden. Maar ik wilde graag meer kennis over code en hoe het in zijn werk gaat, hierdoor heb ik weer een compleet nieuw perspectief in design. Ik ben eerder een UX designer met kennis van code dan andersom. Maar binnen deze minor heb ik door de weken heen wel geleerd tijdens het coderen goed de kennis van user experience design toe te passen binnen mijn applicaties. Ik denk na over verschillende states en goed communiceren naar de gebruiker toe zodat het een duidelijk design is. En ook goed communiceren **met** gebruikers zoals bij Human Centred Design. 
