@@ -1,5 +1,21 @@
-## Vraag:
 In de post [Wat is een goede frontend developer](https://css-tricks.com/what-makes-a-good-front-end-developer/) op CSS tricks staat een lijst interessante mensen die beschrijven wat een frontende developer is. Welke skills denk jij dat een goede frontender moet hebben en wat voor frontender ben jij eigenlijk? Lees ook de [The great divide](https://css-tricks.com/the-great-divide/) van Chris Coyer om deze vraag te beantwoorden.
 
-## Antwoord:
+## Wat maakt een Frontend Developer goed? 👩🏼‍💻
+
+### User experience Design 🎨
+
+Als een frontend developer is het belangrijk naast HTML, CSS en JS, goede kennis te hebben van de **user experience en interface** design. Je bouwt een website of applicatie die gebruikers gaan gebruiken en daarvoor is de user experience van groot belang. Je moet goede feedback ingebouwd hebben zoals een loading state, zodat de gebruiker ziet wat er gebeurt en niet meteen weer weggaat bij slechte user experience. Je moet dus begrijpen wat de **UI stack** inhoud en dit kunnen toepassen om goed te **communiceren** naar je gebruikers.
+
+![](https://www.scotthurff.com/content/images/2019/06/ui-stack.jpg)
+source: [Scott Hurf Blog Post](https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/)
+
+Wanneer er een error voorkomt binnen de code moet je een error state kunnen laten zien aan een gebruiker en weer kunnen terug navigeren naar de vorige pagina. Daarnaast begrip van de **[ui principles](http://bokardo.com/principles-of-user-interface-design/)** is ook een goede skill om te hebben als frontend developer. Als je dit goed toepast verbeter je hiermee het user design voor de gebruiker. 
+
+### User First 🧑🏼
+Als frontend developer moet je de **gebruiker op de eerste plaats** zetten en je kunnen plaatsen in de gebruiker. Jij als developer, die de code en applicatie gebouwd heeft, snapt natuurlijk hoe het werkt. Maar snapt de gebruiker dat ook? Daarom is het ook van belang om je applicatie goed te testen, wat een belangrijke skill is binnen de opleiding CMD. Ook al ben je een frontend developer en geen UX designer toch is het belangrijk om een verstand te hebben van testen en inleving in de gebruiker om te kijken of je applicatie goed werkt. Dit scheelt zeker tijd later in het proces. Dit betekent ook dat je moet letten op **toegankelijkheid** van je applicatie, niet iedereen gebruikt een website op dezelfde manier als jou, en hier moet je ook rekening mee houden. 
+
+Samengevat wat ik denk dat frontend developers als skills moeten hebben is verstand van **user experience** design, de **ui principles** en **ui stack**, de **gebruiker** op de **eerste plaats**, denk na over **toegankelijkheid** en **testen**. Alleen code schrijven en ervan uit gaan dat de gebruiker het snapt omdat jij snapt wat je bouwt, daar kom je niet ver mee en dan loop je geheid tegen dingen op. Gebruik van goede feedback en een goede ervaring ontwerpen zorgt ervoor dat de gebruiker met een positief gevoel de applicatie kan gebruiken.
+
+
+## Wat voor frontender ben ik? 🤓
 ...
