@@ -20,4 +20,4 @@
 
 [De vraag ❓](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/WkN%233:De-vraag-%E2%9D%93)
 
-[Article #3: React VS NextJS](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/React-VS-NextJS)
+[Article #3: Progressive Enhancement](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/Progressive-Enhancement---Wat-is-het-en-waarom-is-het-belangrijk%3F)
