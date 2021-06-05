@@ -7,7 +7,7 @@ In de verschillende vakken die je hebt gevolgd zijn technieken en werkwijzen aan
 Voordat ik begon aan deze minor had ik weinig tot geen kennis over coderen. Dat was een van de redenen dat ik hiervoor koos. Ik was gewoon erg nieuwsgierig en leergierig naar de frontend kant van design. Niet perse omdat ik later zelf een frontender wil worden, maar omdat ik graag de kennis wil hebben over coderen voor later in de design wereld. Ik kan zeker zeggen dat ik heel veel maar dan ook heeeel veel nieuwe dingen heb geleerd in deze 3 maanden. 
 
 ## Meeste indruk 🎬
-De gastcolleges, Testen met Darice de Cuba
+Wat het meeste indruk op mij heeft gemaakt is het samen testen met Darice en de colleges over inclusief design. Dit was een eye opener, en het doet ook pijn om te horen dat zoveel mensen het web niet kunnen gebruiken omdat wij het web slecht hebben ontworpen. Daarnaast vond ik het college van Marie van Driessche over Doof heel interessant om naar te luisteren en dit altijd bij mij blijven. 
 
 # Per vak 🔍
 
@@ -26,13 +26,13 @@ Dit vak vond ik zelf wel lastig omdat er heel veel nieuwe technieken bij kwamen 
 Binnen dit vak heb ik misschien nog wel het meeste geleerd in een korte tijd. Vooral de npm scripts en node js en iets maken op de server samen met een ejs template. Het werken op de server en werken met npm scripts ga ik zeker meenemen voor later. 
 
 ## Browser Technologies 👚
-...
+Bij dit vak heb ik veel geleerd over het opbouwen in lagen van een website. En vooral dat niet alles overal precies hetzelfde op elke browser moet werken, maar zolang de belangrijkste features maar beschikbaar zijn. Ik vond dit leuk om te doen en zeker met de gekozen case, T-shirt maker. Ik heb zelfs geleerd hoe ik met de local storage moet werken. En hoe ik steeds meer kan opbouwen en meer features kan toevoegen om het voor de gebruiker makkelijker te maken. Door feature detection kon ik dan kijken of een gebruiker een bepaalde feature had uitstaan of niet zoals cookies. Het opbouwen in lagen is iets wat ik zeker ga meenemen.
+
+Daarnaast binnen dit vak heb ik geleerd om met een hele snelle deadline alsnog een goed eindproduct neer te zetten. Ik wilde zelf iets meer en uitgebreider concept, maar vanwege de tijd heb ik me toch gefocust op de must have's.
 
 ## Real Time Web 🍿
-wat meegenomen en wat geleerd
+Hier heb ik veel geleerd over het heen en weer verzenden van data tussen client en server side. En hoe je met verschillende clients steeds berichten heen en weer stuurt. Daarnaast ook steeds de juiste feedback aan alle clients geven. Ik vond dit vak erg leuk omdat je ook een soort spelletje ging maken met een API en alles. Ik had nog nooit eerder met socket.io gewerkt en dit was een hele ervaring. Ik ga de ervaring met socket zeker meenemen als ik dat ooit nog een keer moet gebruiken. 
 
 ## Human Centred Design 🔇
-wat meegenomen en wat geleerd
+Binnen dit vak heb ik geleerd om in een korte tijd verschillende prototypes te maken in code. En dit daarna te testen en de belangrijkste bevindingen meenemen naar het eindconcept. Ik vond dit heel tof om te doen ook omdat je met een echt persoon mocht testen. Het was ook heel leuk om te horen dat Darice zo blij was met onze verschillende ontwerpen, dat ze er zelfs een blog over heeft geschreven. 
 
-# Wat heb ik meegenomen als designer 🤓
-wat meegenomen en wat geleerd
