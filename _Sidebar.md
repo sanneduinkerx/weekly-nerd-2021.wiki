@@ -4,7 +4,7 @@
 
 [De vraag ❓](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/WkN%231:-De-vraag-%E2%9D%94)
 
-Article #1: ...
+[Article #1: Balans tussen design en development](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/Het-balans-tussen-Design-en-Development,-en-waarom-dit-belangrijk-is.)
 
 ## Weekly Nerd #2
 
