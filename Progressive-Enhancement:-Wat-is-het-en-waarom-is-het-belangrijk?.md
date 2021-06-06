@@ -100,8 +100,9 @@ Dit is de laatste laag, de kers op de taart. Met deze laag heb je de beste ervar
 
 Met het voorbeeld van een formulier is kort uitgelegd hoe de 3 lagen werken en hoe je dit dan zou kunnen opbouwen. Door te werken met lagen val je terug op de vorige laag als een gebruiker bepaalde functies uit heeft staan.
  
-## Feature detection
-Feature detection is een methode om te checken of een browser bepaalde stukken code ondersteunt of niet. En andere code zou kunnen runnen als het stukje code niet wordt ondersteunt (Mozilla, z.d.). Er zijn een aantal dingen die je kunt doen om te checken of een browser het ondersteunt of niet. In javascript kan dat simpelweg met een if else statement of een kleine test. Bijvoorbeeld bij de 3de laag hierboven met de local storage kan je door middel van een test checken of een gebruiker cookies uit heeft staan of een browser heeft die cookies niet toestaat. Als cookies uit staan werkt de local storage niet. 
+## Feature detection 🔍
+
+Feature detection is een methode om te checken of een browser bepaalde stukken code ondersteunt of niet. En andere code zou kunnen runnen als het stukje code niet wordt ondersteunt (Mozilla, 2021a). Er zijn een aantal dingen die je kunt doen om te checken of een browser het ondersteunt of niet. In javascript kan dat simpelweg met een if else statement of een kleine test. Bijvoorbeeld bij de 3de laag hierboven met de local storage kan je door middel van een test checken of een gebruiker cookies uit heeft staan of een browser heeft die cookies niet toestaat. Als cookies uit staan werkt de local storage niet. 
 
 Door het volgende stukje code in je javascript bestand te plaatsen kun je testen of de browser local storage ondersteunt:
 
@@ -121,11 +122,11 @@ Door het volgende stukje code in je javascript bestand te plaatsen kun je testen
              //niks doen
          }
 
-Dit is een benadering van modernizr. Zelf vond ik de local storage test via deze stackoverflow pagina, https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available. Op de github pagina van modernizr  kun je de originele broncode bekijken.
+*Ik vond deze test van de local storage via deze stackoverflow pagina, [https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available](https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available).* 
 
 Door middel van een kleine test om een item toe te voegen aan de local storage kan het script zien of het lukt of niet.Als de functie `localStorageDetection` false is gebeurt er niks en is de test dus false. Als er wel local storage is ondersteunt geeft de functie true terug en kan daarna in de if statement de code uitgevoerd worden met local storage. 
 
-Je kunt feature detection ook gebruiken binnen CSS met @support. Met @support kun je  aangeven voor welke CSS functie je wilt checken of het support wordt via de browser en binnen dat stukje kan je dan die CSS functie gebruiken en als het niet wordt ondersteunt gebruik je een ander stukje CSS code (Mozilla, z.d.): 
+Je kunt feature detection ook gebruiken binnen CSS met @support. Met @support kun je  aangeven voor welke CSS functie je wilt checken of het support wordt via de browser en binnen dat stukje kan je dan die CSS functie gebruiken en als het niet wordt ondersteunt gebruik je een ander stukje CSS code (Mozilla, 2021b): 
 
       @support (position: sticky) {
 	
@@ -151,4 +152,11 @@ Met dit artikel hoop ik je genoeg geïnformeerd te hebben over het opbouwen in l
 
 ### Bronnenlijst:
 
-
+1. Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Smashing Magazine. 
+[https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+2. Joe (2013, 7 mei). Check if localStorage is available. Stack Overflow. [https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available](https://stackoverflow.com/questions/16427636/check-if-localstorage-is-available) 
+3. Modernizr. (2018, 28 juli). Modernizr/Modernizr. GitHub. [https://github.com/Modernizr/Modernizr/blob/master/feature-detects/storage/localstorage.js](https://github.com/Modernizr/Modernizr/blob/master/feature-detects/storage/localstorage.js) 
+4. Mozilla. (2021, 27 april). Implementing feature detection - Learn web development | MDN. [https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Feature_detection](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Feature_detection)
+5. Mozilla. (2021b, mei 8). @supports - CSS: Cascading Style Sheets | MDN. [https://developer.mozilla.org/en-US/docs/Web/CSS/@supports](https://developer.mozilla.org/en-US/docs/Web/CSS/@supports)
+6. Understanding Progressive Enhancement. (2008, 7 oktober). A List Apart. [https://alistapart.com/article/understandingprogressiveenhancement/](https://alistapart.com/article/understandingprogressiveenhancement/) 
+7. Wikipedia contributors. (2021b, juni 3). Progressive enhancement. Wikipedia. [https://en.wikipedia.org/wiki/Progressive_enhancement](https://en.wikipedia.org/wiki/Progressive_enhancement)
