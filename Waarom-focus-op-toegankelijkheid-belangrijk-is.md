@@ -2,7 +2,7 @@
 
 Toegankelijkheid betekent binnen design dat het te gebruiken is door en voor iedereen. Dit zijn niet alleen mensen met een beperking zoals iemand die een visuele beperking of motorische beperking heeft. Maar zijn ook mensen met een tijdelijke beperking zoals een gebroken arm of de zon schijnt op het scherm en je ziet minder. Daarnaast hebben andere mensen dark mode als preference aan staan of gebruiken liever hun toetsenbord dan de muis om te navigeren. Iedereen gebruikt en ervaart het web anders. Helaas wordt dit vaak vergeten en hierbij zijn vele websites niet toegankelijk voor iedereen. Veel design teams kijken hier pas naar als laatste of wordt zelfs vergeten (Birchall, B., 2019). 
 
-Het blijft jammer om te horen dat veel mensen een slechte ervaring hebben met het web omdat het gewoon niet toegankelijk is voor iedereen en hier moet een verandering in komen. Binnen dit artikel bespreek ik een aantal dingen waar je op moet letten om het web toegankelijker te maken voor iedereen.  
+Het blijft jammer om te horen dat veel mensen een slechte ervaring hebben met het web omdat het gewoon niet toegankelijk is voor iedereen en hier moet een verandering in komen. Binnen dit artikel bespreek ik een aantal dingen waar je op kan letten om het web toegankelijker te maken voor iedereen.  
 
 ## Waar moet je op letten als je een website ontwerpt met focus op toegankelijkheid? ✍🏻
 
