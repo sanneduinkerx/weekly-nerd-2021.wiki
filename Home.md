@@ -12,7 +12,7 @@
 
 [De vraag ❓](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/WkN%232:-de-vraag-%E2%9D%93)
 
-[Article #2: De focus op toegankelijkheid](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/Waarom-focus-op-toegankelijkheid-belangrijk-is)
+[Article #2: Toegankelijkheid op het web](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/Toegankelijkheid-op-het-web)
 
 ## Weekly Nerd #3
 
@@ -20,4 +20,4 @@
 
 [De vraag ❓](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/WkN%233:De-vraag-%E2%9D%93)
 
-[Article #3: Progressive Enhancement](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/Progressive-Enhancement---Wat-is-het-en-waarom-is-het-belangrijk%3FS)
+[Article #3: Progressive Enhancement](https://github.com/sanneduinkerx/weekly-nerd-2021/wiki/Progressive-Enhancement---Wat-is-het-en-waarom-is-het-belangrijk%3F)
